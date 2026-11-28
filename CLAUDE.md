@@ -66,6 +66,7 @@ Dieses Repo ist das Second Brain für die Feuerwehr-Ärmelabzeichen-Sammlung ein
 - Eine Änderung pro Commit, Message auf Deutsch im Präsens (z. B. „Nimmt Abzeichen Altdorf b. Nürnberg auf“).
 - Pushen: `git fetch origin main && git rebase origin/main && git push origin HEAD:main`, danach prüfen, dass der Commit auf `origin/main` liegt. Erst dann „gespeichert“ melden.
 - Nichts löschen; Fehleinträge in der Spalte `notiz` kennzeichnen, außer Daniel sagt ausdrücklich „löschen“.
+- Falsch gelesene Ortsnamen beim Korrigieren in `notiz` als `früher als „<alter Name>“ gelesen` festhalten – genau so formuliert, dann findet die Suche auf der Webseite das Abzeichen auch unter dem alten Namen.
 
 ## Stil
 
