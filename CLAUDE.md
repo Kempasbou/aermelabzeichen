@@ -54,6 +54,7 @@ Dieses Repo ist das Second Brain für die Feuerwehr-Ärmelabzeichen-Sammlung ein
 - Ist ein Abzeichen schon vorhanden und Daniel sagt „aufnehmen“ bzw. „noch eins“, wird `anzahl` um die genannte Zahl (sonst 1) erhöht, keine neue Zeile.
 - Das bestehende Foto bleibt; ein neues Foto nur ersetzen, wenn Daniel es sagt.
 - Ordnerfotos: Gezählt wird nur das vorne sichtbare Abzeichen je Fach. Was dahinter steckt bzw. spiegelverkehrt durchscheint, ist die Rückseite (bzw. die Rückseite des Blatts) und wird nicht gezählt.
+- **Goldfaden = eigene Ausführung**: Ein Abzeichen mit goldener Stickerei/Goldfaden ist die Ausführung für Führungsdienstgrade und gilt immer als eigenes Abzeichen (eigene Zeile), auch wenn die Normalausführung desselben Orts schon vorhanden ist. In `notiz`: „Goldfaden-Ausführung für Führungsdienstgrade, Normalausführung Nr. `id`“ (bzw. umgekehrt bei der Normalausführung). Beim Abgleich nur Ausführungen gleicher Fadenfarbe als „vorhanden“ werten.
 
 ## Eingang (Fotos von der Webseite)
 
